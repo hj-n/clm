@@ -1,6 +1,6 @@
 # Adjusted Internal Validation Measures ($`IVM{}_A`$)
 
-This repository contains the source codes of adjusted internal validation measures (adjusted IVMs), introduced by our paper "Measuring the Validity of Clustering Validation Dataset" (Under review). 
+This repository contains the source codes of adjusted internal validation measures (adjusted IVMs) and experiments, introduced by our paper "Measuring the Validity of Clustering Validation Dataset" (IEEE TPAMI). 
 
 ## What are adjusted IVMs?
 
@@ -91,7 +91,22 @@ Please contact [hj@hcil.snu.ac.kr](mailto:hcil.snu.ac.kr) if there exists any is
   
 ### Reference
 
-TBA
+Jeon, Hyeon, Michaël Aupetit, DongHwa Shin, Aeri Cho, Seokhyeon Park, and Jinwook Seo. "Measuring the Validity of Clustering Validation Datasets." IEEE Transactions on Pattern Analysis and Machine Intelligence (2025).
+
+```bib
+@ARTICLE{10909451,
+  author={Jeon, Hyeon and Aupetit, Michaël and Shin, DongHwa and Cho, Aeri and Park, Seokhyeon and Seo, Jinwook},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence}, 
+  title={Measuring the Validity of Clustering Validation Datasets}, 
+  year={2025},
+  volume={47},
+  number={6},
+  pages={5045-5058},
+  keywords={Reliability;Benchmark testing;Protocols;Training;Standards;Size measurement;Mutual information;Indexes;Electronic mail;Data mining;Clustering;clustering validation;internal clustering validation;external clustering validation;clustering benchmark},
+  doi={10.1109/TPAMI.2025.3548011}
+}
+```
+
  
 
 	
